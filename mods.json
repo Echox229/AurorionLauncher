@@ -1,0 +1,7 @@
+{
+  "mods": [
+    { "id": "sodium", "nome": "Sodium", "descricao": "Mais FPS" },
+    { "id": "ferrite-core", "nome": "FerriteCore", "descricao": "Usa menos memória RAM" },
+    { "id": "modernfix", "nome": "ModernFix", "descricao": "Abre o jogo mais rápido e usa menos RAM" }
+  ]
+}
