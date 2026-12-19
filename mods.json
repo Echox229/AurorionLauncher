@@ -1,7 +1,12 @@
 {
   "mods": [
-    { "id": "sodium", "nome": "Sodium", "descricao": "Mais FPS" },
-    { "id": "ferrite-core", "nome": "FerriteCore", "descricao": "Usa menos memória RAM" },
-    { "id": "modernfix", "nome": "ModernFix", "descricao": "Abre o jogo mais rápido e usa menos RAM" }
+    { "id": "SEU-MOD-NORMAL", "nome": "Nome do mod", "descricao": "O que ele faz" },
+
+    { "id": "sodium", "nome": "Sodium", "descricao": "Mais FPS", "desempenho": true },
+    { "id": "ferrite-core", "nome": "FerriteCore", "descricao": "Usa menos RAM", "desempenho": true },
+    { "id": "modernfix", "nome": "ModernFix", "descricao": "Abre mais rápido e usa menos RAM", "desempenho": true },
+    { "id": "immediatelyfast", "nome": "ImmediatelyFast", "descricao": "Interface e render mais rápidos", "desempenho": true },
+    { "id": "entityculling", "nome": "Entity Culling", "descricao": "Não desenha o que não está visível", "desempenho": true },
+    { "id": "dynamic-fps", "nome": "Dynamic FPS", "descricao": "Reduz o uso quando a janela está em segundo plano", "desempenho": true }
   ]
 }
